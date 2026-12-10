@@ -9,3 +9,6 @@ dependencies = [
     "isort>=9.0.2",
     "python-dotenv>=1.2.4",
 ]
+[tool.uv.workspace]
+members = []
+exclude = ["search-agent"]
