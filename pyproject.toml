@@ -11,4 +11,4 @@ dependencies = [
 ]
 [tool.uv.workspace]
 members = []
-exclude = ["search-agent"]
+exclude = ["search-agent", "agents-under-the-hood"]
